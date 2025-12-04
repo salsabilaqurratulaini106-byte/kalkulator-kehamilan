@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Kehamilan Akurat</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🤰 Kalkulator Kehamilan Online</h1>
+            <p>Hitung Hari Perkiraan Lahir (HPL) dan usia kehamilan saat ini menggunakan Rumus Naegele.</p>
+        </header>
+
+        <main>
+            <form id="kalkulator-form" class="form-card">
+                <h2>Input Data</h2>
+                <div class="form-group">
+                    <label for="hpht-date">Hari Pertama Haid Terakhir (HPHT):</label>
+                    <input type="date" id="hpht-date" required>
+                    <small>Masukkan tanggal awal siklus haid terakhir Anda.</small>
+                </div>
+                <button type="submit" class="btn-primary">Hitung Hasil Kehamilan</button>
+            </form>
+
+            <div id="hasil-container" class="result-card" style="display:none;">
+                <h2>✅ Hasil Perkiraan</h2>
+                
+                <div class="result-box">
+                    <p class="result-label">Hari Perkiraan Lahir (HPL):</p>
+                    <p class="result-value" id="hpl-date">--</p>
+                </div>
+                
+                <div class="result-box highlighted">
+                    <p class="result-label">Usia Kehamilan Saat Ini:</p>
+                    <p class="result-value" id="usia-kehamilan">--</p>
+                </div>
+
+                <p class="note">Catatan: Hasil ini adalah perkiraan dan perlu dikonfirmasi oleh dokter atau bidan Anda.</p>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Kalkulator Kehamilan | Dibuat dengan HTML, CSS, dan JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
